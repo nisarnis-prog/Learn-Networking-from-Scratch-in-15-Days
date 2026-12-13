@@ -7,7 +7,7 @@ Prepared by Nisar Muhammad · [@nisarmohammed](https://www.instagram.com/nisarmo
 
 Start with a two-computer network. By Day 15, you can explain how packets travel, calculate IPv4 subnets, and work through a small-business network that separates staff, guests and shared services. The course is written for students, career starters, IT support teams and new system administrators.
 
-**[START VISUAL LEARNING](Guides/Networking_15_Days_Visual_Learning_Guide.md)** · **[READ PDF ONLINE](Guides/Networking_15_Days_Complete_Beginners_Guide.pdf)** · **[DOWNLOAD PDF](Guides/Networking_15_Days_Complete_Beginners_Guide.pdf?raw=true)**
+**[START VISUAL LEARNING](Guides/Networking_15_Days_Visual_Learning_Guide.md)** · **[READ PDF ONLINE](Guides/Networking_15_Days_Complete_Beginners_Guide.pdf)** · **[DOWNLOAD PDF](https://github.com/nisarnis-prog/Learn-Networking-from-Scratch-in-15-Days/releases/download/v1.0.0/Networking_15_Days_Complete_Beginners_Guide.pdf)**
 
 <a href="Guides/Networking_15_Days_Complete_Beginners_Guide.pdf"><img src="Guides/Networking_Guide_Cover.png" width="290" alt="Actual cover of the complete beginner's PDF guide"></a>
 
